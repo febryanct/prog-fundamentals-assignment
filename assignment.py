@@ -1,2 +1,2 @@
 print("Name : Bryan")
-print(:Fav : Python")
+print("Fav : Python")
